@@ -13,6 +13,6 @@ I first learned Figma through this helpful tutorial:
 
 ### Screenshots
 
-<img src="./figma-design/sr1.png" width="400"/>
+<img src="sr1.png" width="400"/>
 <br/>
-<img src="./figma-design/sr2.png" width="400"/>
+<img src="sr2.png" width="400"/>
